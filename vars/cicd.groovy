@@ -1,4 +1,4 @@
-def gitdownload(String repo) {
-    git branch: 'master',
-        url: "https://github.com/haritha422/${repo}.git"
+def gitdownload(repo) 
+{
+    git "https://github.com/IntelliqDevops/${repo}.git"
 }
